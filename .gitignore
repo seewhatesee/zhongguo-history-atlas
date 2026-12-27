@@ -1,0 +1,8 @@
+node_modules/
+dist/
+private/
+*.local
+.env*
+.DS_Store
+src/data/drafts.local.json
+RESEARCH_LOG.local.md

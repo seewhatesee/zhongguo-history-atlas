@@ -1,0 +1,109 @@
+[
+  {
+    "id": "prehistoric",
+    "name": "史前文明",
+    "start": -10000,
+    "end": -2071,
+    "polities": "区域考古文化 · 早期国家",
+    "note": "考古文化不等同于王朝或族群；早期年代为概略范围。"
+  },
+  {
+    "id": "xia-shang-zhou",
+    "name": "夏商西周",
+    "start": -2070,
+    "end": -771,
+    "polities": "夏（传统纪年）· 商 · 西周及区域政治体",
+    "note": "夏及早期纪年仍有研究争议；分期不是精确疆域。"
+  },
+  {
+    "id": "spring",
+    "name": "春秋战国",
+    "start": -770,
+    "end": -222,
+    "polities": "周王室 · 吴 · 越 · 楚 · 秦等"
+  },
+  {
+    "id": "qin",
+    "name": "秦",
+    "start": -221,
+    "end": -207,
+    "polities": "秦帝国"
+  },
+  {
+    "id": "han",
+    "name": "楚汉与两汉",
+    "start": -206,
+    "end": 220,
+    "polities": "楚汉政权 · 西汉 · 新 · 东汉"
+  },
+  {
+    "id": "three",
+    "name": "三国两晋",
+    "start": 220,
+    "end": 420,
+    "polities": "魏 · 蜀汉 · 吴 · 西晋 · 东晋 · 十六国"
+  },
+  {
+    "id": "northsouth",
+    "name": "南北朝",
+    "start": 420,
+    "end": 589,
+    "polities": "南朝宋齐梁陈 · 北魏及后继政权"
+  },
+  {
+    "id": "suitang",
+    "name": "隋唐",
+    "start": 581,
+    "end": 907,
+    "polities": "隋 · 唐 · 武周 · 吐蕃等"
+  },
+  {
+    "id": "five",
+    "name": "五代十国",
+    "start": 907,
+    "end": 960,
+    "polities": "五代诸朝 · 吴越 · 其他区域政权 · 契丹"
+  },
+  {
+    "id": "northsong",
+    "name": "北宋时期",
+    "start": 960,
+    "end": 1127,
+    "polities": "宋 · 辽 · 西夏 · 大理 · 金（后期）"
+  },
+  {
+    "id": "southsong",
+    "name": "南宋时期",
+    "start": 1127,
+    "end": 1279,
+    "polities": "南宋 · 金 · 西夏 · 大理 · 蒙古/元（后期）"
+  },
+  {
+    "id": "yuan",
+    "name": "元",
+    "start": 1271,
+    "end": 1368,
+    "polities": "元及同时期政权"
+  },
+  {
+    "id": "ming",
+    "name": "明",
+    "start": 1368,
+    "end": 1644,
+    "polities": "明及同时期政权"
+  },
+  {
+    "id": "qing",
+    "name": "清",
+    "start": 1636,
+    "end": 1912,
+    "polities": "清 · 明末及南明等并存政权"
+  },
+  {
+    "id": "modern",
+    "name": "近现代",
+    "start": 1912,
+    "end": 2026,
+    "polities": "另建近现代史文献体系"
+  }
+]
